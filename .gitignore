@@ -1,0 +1,11 @@
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+known_faces/
+*.npy
+*.npz
+*.zip
+*.xlsx
+*.XLSX
